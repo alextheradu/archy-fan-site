@@ -193,6 +193,10 @@
       figure img {
         width: 200px;
       }
+
+      figcaption {
+        width: 200px;
+      }
       .testimonial {
         display: inline-block;
         width: 220px;
@@ -347,6 +351,26 @@
           <img src="images/train.png" alt="archer fit check" />
           <figcaption>why the fit lwk tuff</figcaption>
         </figure>
+        <figure>
+          <img src="images/eating.png" alt="archer eating ramen" />
+          <figcaption>twin got TWO bowls and aint offer me nuthin</figcaption>
+        </figure>
+        <figure>
+          <img src="images/japan.png" alt="archer throwing up a peace sign in japan" />
+          <figcaption>peace sign so u know hes larping in japan</figcaption>
+        </figure>
+        <figure>
+          <img src="images/ponderous.png" alt="archer looking out over the city" />
+          <figcaption>he think he the thinker lwk </figcaption>
+        </figure>
+        <figure>
+          <img src="images/selfie.png" alt="archer selfie with a giant crab sign" />
+          <figcaption>giant crab behind him and he tryna ignore it</figcaption>
+        </figure>
+        <figure>
+          <img src="images/uh.png" alt="archer looking at the camera" />
+          <figcaption>uh</figcaption>
+        </figure>
       </section>
 
       <section id="quiz">
@@ -496,6 +520,31 @@
           image: "train.png",
           text: "train late but the fit on time. thumbs up",
         },
+        {
+          name: "ramen",
+          image: "eating.png",
+          text: "u said u wasnt hungry then ordered two bowls",
+        },
+        {
+          name: "japan",
+          image: "japan.png",
+          text: "u went on one trip and its ur whole personality now",
+        },
+        {
+          name: "pondering",
+          image: "ponderous.png",
+          text: "u been staring at the view for 20 minutes. it was not that deep",
+        },
+        {
+          name: "crab",
+          image: "selfie.png",
+          text: "theres always something behind u. check rn",
+        },
+        {
+          name: "uh",
+          image: "uh.png",
+          text: "uh",
+        },
       ];
 
       const quizResult = document.querySelector("#quiz-result");
@@ -503,7 +552,7 @@
         .querySelector("#quiz-form")
         .addEventListener("submit", (event) => {
           event.preventDefault();
-          // The answers do nothing, it's random
+          // whole things is random lmao get trozllOOoolled
           const archer = archers[Math.floor(Math.random() * archers.length)];
           quizResult.innerHTML = `
             <h3>YOU ARE ${archer.name.toUpperCase()} ARCHER</h3>
